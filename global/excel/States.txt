@@ -1,256 +1,256 @@
 state	id	group	Laz / status	remhit	nosend	transform	aura	curable	curse	active	immed	restrict	disguise	blue	attblue	damblue	armblue	rfblue	rlblue	rcblue	stambarblue	rpblue	attred	damred	armred	rfred	rlred	rcred	rpred	exp	plrstaydeath	monstaydeath	bossstaydeath	hide	shatter	udead	life	green	pgsv	nooverlays	noclear	bossinv	meleeonly	notondead	overlay1	overlay2	overlay3	overlay4	pgsvoverlay	castoverlay	removerlay	stat	setfunc	remfunc	missile	skill	itemtype	itemtrans	colorpri	colorshift	light-r	light-g	light-b	onsound	offsound	gfxtype	gfxclass	cltevent	clteventfunc	cltactivefunc	srvactivefunc	eol
-st0	0																																																															so0	so0							0
-st1	1																															1		1	1	1									ol316						ol315								90	108	255	255	255	so365	so0							0
-st2	2																																				1	1												ol274									80	104	128	255	128	so376	so0							0
-st3	3						1				1							1																											ol3					ol2		is39												so2367	so0							0
-st4	4						1				1									1																									ol5					ol4		is43												so2366	so0							0
-st5	5						1				1								1																										ol7					ol6		is41												so2368	so0							0
-st6	6																																																															so0	so0							0
-st7	7																																																															so0	so0							0
-st8	8						1				1							1	1	1																									ol9	ol10				ol8	ol362	is41												so2369	so2534							0
-st9	9							1																																					ol128					ol69		is36												so2445	so0							0
-st10	10		RETRIBUTE					1	1																	1	1	1	1																ol155					ol154														so2358	so2534							0
-st11	11													1																																						is67							90	108	150	215	255	so365	so0							0
-st12	12				1																																																											so0	so0							0
-st13	13		FORCE SHOUT																					1																					ol523														13	13	64	64	255	so4896	so2534							0
-st14	14		VESSEL OF JUDGMENT																																										ol396																			so2377	so2534						146	0
-st15	15		MONSTER PALSHIFT																																										ol167							is67												so2413	so2534							0
-st16	16		BLOOD FURY				1																																						ol76					ol75		is329							55	100	255	128	128	so2474	so2534							0
-st17	17		BLOODHATRED						1		1					1																													ol294							is74												so2511	so2534							0
-st18	18		UNKNOWN																																																													so0	so0							0
-st19	19		BAAL SHARD CURSE																																										ol493					ol493		is35							60		128	144	255	so2368	so2534							0
-st20	20		BLOODBATH								1					1																													ol294							is348							65	1	255	128	128	so478	so2534							0
-st21	21																																												ol148																			so0	so0							0
-st22	22		RAPTURE																																										ol80							is68												so422	so2534							0
-st23	23							1																																					ol129					ol69														so2469	so0							0
-st24	24																																																															so0	so0							0
-st25	25		ON-KILL CURSE																																										ol275							is507							140	73	255			so2388	so2534							0
-st26	26		MALE WITCH																																										ol455	ol454						is25												so4851	so2534						146	0
-st27	27							1							1	1																													ol77																			so2486	so0							0
-st28	28		HOUNFOR STATE																																																								37	32	128	196	255	so0	so0							0
-st29	29		UNSEELIE CURSE									1																																						ol311		is74							160	40			30	so4783	so2534							0
-st30	30		MINION RADIUS AURA				1									1																													ol433							is25												so0	so0							0
-st31	31		ARCANE FURY																																										ol544	ol545													170	73	255			so0	so0							0
-st32	32	5	ECSTATIC FRENZY													1									1																				ol83					ol83		is67												so4821	so2534							0
-st33	33		FIREDANCE																																										ol516					ol516		is329							20	1	255	192	192	so2579	so2534							0
-st34	34	3	VANQUISH MERC VER			1						1	1			1																										1	1							ol444	ol444	is25		7					50	1	255	255	192	so453	so2534	1	2021					0
-st35	35		NEPHALEM WEAPONS									1																																	ol534					ol533									140	73				so4803	so2534							0
-st36	36						1																																						ol19	ol20													150	7		255		so2372	so0							0
-st37	37		HARD MODE AURA				1																																													is25												so0	so0							0
-st38	38		MERC AURA				1																																											ol303		is110												so2358	so2534							0
-st39	39		ICE ELEMENTALS AURA														1																																			is182												so0	so0							0
-st40	40		BURNING VEIL				1									1																													ol298					ol460									124	100	255	192	128	so0	so0							0
-st41	41						1				1					1																													ol385							is25												so2521	so0							0
-st42	42		MON AURA				1				1					1																													ol103	ol104						is25												so2355	so0							0
-st43	43		SYMPHONY OF DESTR																																										ol506				ol508															so4803	so2534							0
-st44	44		APPLE																																										ol527					ol528									250	73				so4783	so2534							0
-st45	45		CHRONOFIELD																																										ol487	ol410				ol487		is67							45	108	128	128	255	so2439	so2534							0
-st46	46		HOUNFOR																																																													so0	so0							0
-st47	47						1				1	1				1	1																												ol386							is359												so2487	so0							0
-st48	48						1				1																																		ol387							is57												so2511	so0							0
-st49	49						1				1				1	1																													ol116	ol117						is68												so0	so0							0
-st50	50						1																																						ol361					ol361														so2486	so2534							0
-st51	51						1				1																																		ol388							is74												so2493	so0							0
-st52	52																								1																											is31							115	101	255	128	64	so0	so0							0
-st53	53	10						1	1																					1															ol124						ol439													so2377	so0							0
-st54	54																																																					7										so0	so0							0
-st55	55		WITCH SPARKLES				1																																						ol498					ol498														so2364	so0							0
-st56	56							1																																					ol132					ol69														so2477	so0							0
-st57	57	2	BLACK MASS																																																	is338							125	105	255	128	255	so0	so0							0
-st58	58		FORTRESS LOCKOUT									1																																								is181							85	1	255	128		so0	so2534							0
-st59	59		KNIGHT OF DEATH				1																																						ol446					ol69		is0							50	1	255	128	156	so9	so2534							0
-st60	60		COUATL AURA					1																1																					ol136					ol69		is170												so2468	so0							0
-st61	61							1																		1	1	1	1																ol137					ol69		is41												so0	so0							0
-st62	62									1																											1																											so0	so0					85		0
-st63	63		HYMN																																															ol448	ol449	is208							80	22	255	174	128	so2353	so2534							0
-st64	64		BEACON																																										ol422																			so4790	so2534						146	0
-st65	65		SHAMANIC TRANCE													1																													ol490					ol489		is411							25	1	255	128	128	so2511	so2534							0
-st66	66		BROADSIDE LOCKOUT									1					1																																			is181							90	1		128	255	so0	so2534							0
-st67	67						1				1						1																																			is36							33	109	255		255	so2378	so2534							0
-st68	68		NECRO PET STATE																																																								36	20		255	255	so0	so0							0
-st69	69						1				1																																		ol388							is68												so2493	so0							0
-st70	70		LIGHTNING SHIELD				1																																						ol450					ol451		is128							75	1	81	81	255	so2493	so2534							0
-st71	71																																																			is433												so0	so0							0
-st72	72																																																			is434												so0	so0							0
-st73	73																																																			is435												so0	so0							0
-st74	74		UNKNOWN																																										ol128					ol69		is36												so2445	so0							0
-st75	75		FAERIE FIRE																																										ol10					ol8														so2353	so2534						146	0
-st76	76		SCOURGE PET STATE																																										ol427					ol413														so0	so0							0
-st77	77		WAR SPIRIT																																										ol428	ol429				ol430									35	1	255	255	128	so2346	so2534						146	0
-st78	78		PHASE BOMB DEBUFF																																										ol471					ol337		is39							88	106	128	255	255	so2442	so2534							0
-st79	79										1																																									is416												so0	so0							0
-st80	80		TAKEDOWN				1										1																																			is171							110	49	255	255	64	so0	so0							0
-st81	81		BLADES OF LIGHT (DEP)							1																																											7	4										so0	so0					90	145	0
-st82	82		SHADOW REFUGE				1																																													is67							95	40	255	128	64	so2356	so2534							0
-st83	83	2									1																																									is436												so0	so0							0
-st84	84	10	OFFENSIVE COTH																																										ol439							is34							140	34		255		so2369	so2534							0
-st85	85				1																																																											so0	so0							0
-st86	86	1			1																																																											so0	so0							0
-st87	87		LIGHTNING ARENA																																										ol211	ol212													44	1	64	192	255	so0	so2534					90	146	0
-st88	88		ON-KILL CURSE																																										ol454	ol459					ol333	is507							5	1	255	255	255	so0	so2534							0
-st89	89		COLOSSEUM					1																	1																				ol128						ol502	is25							20	1		128	255	so1943	so2534							0
-st90	90													1																																													100	108	150	215	255	so0	so0							0
-st91	91																																																										70	100	255	178	64	so0	so0							0
-st92	92																																																															so0	so0							0
-st93	93		HELLCAT AURA				1				1	1																																	ol445							is74							105	40	64	128	255	so2353	so0							0
-st94	94		OVERLAY																																											ol163						is169												so0	so0							0
-st95	95		THUNDERBEAR STATE									1																																	ol303	ol335	ol334					is67							105	34	128	255	255	so2346	so2534							0
-st96	96																															1	1			1																	15						85	15		128	255	so0	so0							0
-st97	97	3	SORCERESS MORPH										1																													1								ol29														so0	so0	2	1					0
-st98	98																															1	1																				4	2										so0	so0							0
-st99	99																															1	1	1		1																	10			sk124								so2388	so0							0
-st100	100																																																															so0	so0							0
-st101	101		SNAKE POISON CURSE																																		1	1							ol427					ol274									20	105	192	255	192	so376	so2534							0
-st102	102																																																															so0	so0							0
-st103	103		WRAITHVERGE																							1	1	1	1																ol166														70	102	255	255		so2358	so2534							0
-st104	104																															1	1	1		1																												so0	so0							0
-st105	105																														1	1	1																															so0	so0							0
-st106	106																																																															so0	so0							0
-st107	107																															1	1	1	1	1																												so0	so0							0
-st108	108						1																								1																																	so0	so0							0
-st109	109																																																															so0	so0							0
-st110	110																																												ol256									10										so0	so0							0
-st111	111		SUMMON JINNI																																										ol398					ol69		is333							25	1	255	128		so0	so0							0
-st112	112																																												ol397														95	100	255	178	64	so1943	so2534							0
-st113	113		TAINTED BLOOD				1																														1	1							ol415							is74												so376	so2534							0
-st114	114							1	1																																				ol223																			so0	so0							0
-st115	115																																												ol224																			so0	so0							0
-st116	116		NOVA CHARGE																																										ol207	ol208													40	1	192	192	255	so0	so2534						146	0
-st117	117		MONSTER PALSHIFT																																																								70	69	255	128		so0	so0							0
-st118	118																														1	1	1			1																												so0	so0							0
-st119	119		PATH OF FLAMES																																										ol211	ol212													44	1	255	192	64	so0	so2534						146	0
-st120	120		MOONSTRIKE													1																													ol424							is7							10	1	144	144	255	so1943	so2534							0
-st121	121	8	SKILL TIMER																																																													so0	so0							0
-st122	122		DEATHS FURY TOTEM								1																																		ol365							is150							20	1	255	192	192	so0	so0							0
-st123	123		BLOOD TIDE TOTEM								1																																		ol366							is76							20	1	255	192	192	so0	so0							0
-st124	124	3	DEATHLORD			1	1					1	1				1																									1								ol413	ol337	is25							50	1	192	255	192	so4781	so2534	1	1275					0
-st125	125		BATSTRIKE																																				1										ol441			is321	1	1										so0	so2534							0
-st126	126		LIONESS								1	1				1	1																																			is212							100	101	255	192	128	so0	so0							0
-st127	127		GREATER MANIF								1																																									is445												so0	so0							0
-st128	128																1																												ol59	ol57						is31												so0	so0							0
-st129	129														1	1																													ol60	ol57						is19												so0	so0							0
-st130	130																		1																										ol61	ol58						is41												so0	so0							0
-st131	131																	1																											ol62	ol57						is39												so0	so0							0
-st132	132																			1																									ol63	ol58						is43												so0	so0							0
-st133	133																					1																							ol64	ol58						is45												so0	so0							0
-st134	134																																												ol65	ol57							9	6										so0	so0							0
-st135	135																																												ol66	ol58																		so0	so0							0
-st136	136																				1																								ol67	ol58						is10												so0	so0							0
-st137	137																																												ol68	ol57																		so0	so0							0
-st138	138		ELEMENTAL TOTEM								1																																		ol368							is36							20	1	255	192	192	so0	so0							0
-st139	139		MOON QUEEN																																																						tors	dblu	30	1	128	128	255	so4783	so0							0
-st140	140	3	MERC BEAR MORPH			1							1			1	1																										1										14											so2346	so2346	1	431					0
-st141	141		UNUSED																																																													so0	so0							0
-st142	142		UNKNOWN																																																		5											so0	so0							0
-st143	143		RESONANCE DEBUFF				1																																											ol519		is74												so0	so2534							0
-st144	144	3	RATHMAS CHOSEN													1																													ol406					ol69		is110							200	73	255			so4852	so2534							0
-st145	145		QUEEN OF BLADES																																										ol218					ol213														so0	so2534						146	0
-st146	146																																																				12	8										so0	so0							0
-st147	147		KRAKEN STANCE				1				1																																		ol388							is34												so2524	so0							0
-st148	148		HOWLING TOTEM								1																																		ol369							is25							20	1	255	192	192	so0	so0							0
-st149	149		MANA TIDE TOTEM								1	1																																	ol548																			so0	so0							0
-st150	150									1																																											11											so0	so0					89		0
-st151	151		UNUSED																																																	is190												so0	so0							0
-st152	152		ELFIN ARROWS																																																													so0	so0							0
-st153	153			1													1																												ol475					ol475		is25	2				armo	lblu	30	1	128	128	255	so501	so365							0
-st154	154																															1	1	1		1																												so0	so0							0
-st155	155		BACCHANALIA																																																	is268					weap	cred						so4820	so0							0
-st156	156								1																1																				ol213							is171												so0	so0							0
-st157	157	3	DRUID MORPH			1							1																													1								ol29														so0	so0	2	5					0
-st158	158		SPECIAL ON-KILL CURSE																																										ol540							is507							140	73	255			so2388	so2534							0
-st159	159						1																																						ol372							is441												so2446	so0							0
-st160	160	3	BANEBLADE				1					1				1	1																												ol496					ol332	ol311	is25					tors	dblu	50	73	192	192	255	so4783	so2534	2	1					0
-st161	161	3	SUPERBEAST			1							1			1																													ol111	ol112	ol254			ol337		is329							82	73	255	144	255	so4713	so2534	1	1220					0
-st162	162		MAHASATTVA																							1	1	1	1																														150	69	255			so1076	so2534							0
-st163	163		GRAVEYARD																																										ol455	ol454						is25												so4851	so2534						146	0
-st164	164		UNUSED				1																																																				10		255	255	255	so0	so0							0
-st165	165																																																															so0	so0							0
-st166	166																																																															so0	so0							0
-st167	167																																																															so0	so0							0
-st168	168																																																															so0	so0							0
-st169	169																																																															so0	so0							0
-st170	170				1																																																											so0	so0							0
-st171	171				1																																																											so0	so0							0
-st172	172																															1	1			1								1									17		ml173									so2388	so0							0
-st173	173																															1	1	1		1								1									18		ml115									so2458	so0							0
-st174	174																																												ol167																			so0	so0							0
-st175	175																																												ol25																			so0	so0							0
-st176	176	3				1							1																																					ol30														so0	so0	1	149					0
-st177	177		VARIOUS								1																																																					so0	so0							0
-st178	178		MONSTER SUPERBEAST													1																													ol111	ol112	ol254			ol337		is25							80	73	255	96	255	so4713	so2534							0
-st179	179		CRANE STANCE				1				1					1																													ol385							is25												so2527	so0							0
-st180	180		AMAZING GRACE				1									1																													ol497							is338												so0	so0							0
-st181	181		SLAYER OVERLAY																																										ol318					ol318		is434							80	73	255			so0	so0							0
-st182	182		FLASH GRAPHIC																																										ol305	ol304													115	108			255	so0	so0							0
-st183	183	3	BLOODFLASH GRAPHIC			1							1																																ol111	ol112	ol254			ol84									82	73	255	144	255	so4938	so4939	1	2108					0
-st184	184	3	PORKULATOR			1		1					1																													1								ol69														so1635	so2534	1	1747					0
-st185	185		LIFEBLOOD																																										ol520					ol519		is74												so0	so2534							0
-st186	186		DARK KING																																										ol160					ol159														so2443	so2534							0
-st187	187	6					1																																						ol339					ol338	ol340	is127												so2443	so2534							0
-st188	188	6					1																																						ol339					ol338	ol340	is409												so2443	so2534							0
-st189	189	3	1.B9 NEW STATE			1	1					1	1			1																										1								ol311	ol311	is25							50	1	192	255	192	so453	so2534	1	1687					0
-st190	190		SPELLBIND																																															ol311		is74							105	74	255	64	64	so453	so2534							0
-st191	191		HEALING POTION				1																																						ol27					ol26		is74												so0	so2534							0
-st192	192	6					1																																						ol339					ol338	ol340	is87												so2443	so2534							0
-st193	193		INNER FIRE				1																																						ol27					ol26		is74							75	1	255	178	64	so2477	so2534							0
-st194	194		MARK OF THE WILD				1									1																													ol255					ol229		is25							75	1	255	255	144	so2527	so2534							0
-st195	195		DARK POWER				1									1																													ol300																			so0	so2534							0
-st196	196		BLOODLUST				1									1																													ol298					ol460									50	1	255	192	128	so0	so2534							0
-st197	197		SACRED ARMOR				1										1																												ol341					ol342		is34							100	73	64	172	255	so2378	so4929							0
-st198	198		CAUTIOUS STRIKE				1										1																																			is36							100	1	128	128	255	so2521	so2534							0
-st199	199		RAVEN HEART				1																																						ol324					ol325		is331							255	73	128	255	128	so3338	so2534							0
-st200	200		WHEN STRUCK CURSE																																										ol308							is420												so0	so0							0
-st201	201	3				1							1			1																													ol538	ol507				ol537		is329							2	73	128	255	128	so4713	so2534	1	2107					0
-st202	202		MIASMA					1																																					ol518					ol69		is119							110	105		128	255	so0	so2534							0
-st203	203		BANISH					1	1																																				ol299					ol69		is36							110	1	32	144	255	so2477	so2534							0
-st204	204		DOOM					1	1																																				ol363														110	100	255	64		so2486	so2534							0
-st205	205		POISON FLASH																																										ol314	ol313													115	104	64	255	64	so0	so0							0
-st206	206		MOUNTAIN KING								1					1																																				is359							51	1	255	224	202	so0	so0							0
-st207	207	13	GOODBERRY				1																																						ol462	ol463				ol79		is74												so2681	so2534							0
-st208	208	5	DEMONIC SPEED				1																		1																				ol502							is67							70	1	255	174	174	so2378	so2534							0
-st209	209		VANQUISH				1									1																													ol322					ol323		is25							100	101	255	255		so3182	so2534							0
-st210	210		DEMON BLOOD AURA																																										ol302							is76												so2474	so0							0
-st211	211		KING KOTH OVERLAY																																										ol167																			so0	so0							0
-st212	212		UNHOLY ARMOR				1																																						ol328					ol329		is34							100	73	128	255	144	so2370	so2534							0
-st213	213		ACID FIENDS AURA																																										ol355							is332												so2482	so0							0
-st214	214										1																																									is437												so0	so0							0
-st215	215		TERROR STRIKE				1					1					1																												ol303	ol335	ol334					is329							105	73	192	128	255	so2361	so2534							0
-st216	216		TOTEM GRAPHIC																																																								36	20	192	255	192	so0	so0							0
-st217	217		THUNDERGOD																																										ol370					ol371														so2444	so2534						146	0
-st218	218		MOONBEAM				1																																													is36							110	100	144	212	255	so2391	so0							0
-st219	219		CELERITY				1																																											ol226	ol225	is67							55	102	255	255	96	so2378	so2534							0
-st220	220		DARK STAR OVERLAY																																										ol318	ol422						is434							80	73			255	so2443	so2534							0
-st221	221		HIVE																																										ol209	ol210													38	1	192	255	192	so0	so2534						146	0
-st222	222		LIONESS									1				1	1																																			is212							40	1	255	192	168	so0	so0							0
-st223	223		PERCENT LIFEDRAIN				1				1																																									is74												so0	so0							0
-st224	224	6					1																																						ol339					ol338	ol340	is85												so2443	so2534							0
-st225	225	6					1																																						ol339					ol338	ol340	is80												so2443	so2534							0
-st226	226	6					1																																						ol339					ol338	ol340	is79												so2443	so2534							0
-st227	227		SHOWER OF ROCKS					1															1																						ol480					ol69		is119							120	1		255		so2456	so2534							0
-st228	228		SCREAMING EAGLE					1																1																					ol478	ol479				ol69		is68												so4766	so2534							0
-st229	229		MERKABAH														1																												ol101	ol102																		so0	so2534							0
-st230	230		WYCHWIND AND BTS																						1																											is36							105	108	192	128	255	so0	so2534							0
-st231	231	3	TRAP RAT MORPH			1	1					1	1			1	1																									1								ol311	ol311	is25							50	1	255	255	192	so453	so2534	1	1686					0
-st232	232						1				1						1																																			is39							50	73	255		255	so2445	so2534							0
-st233	233						1				1						1																																			is36												so2378	so2534							0
-st234	234		WHEN KILL CURSE																																																	is74												so0	so0							0
-st235	235		VINDICATE					1	1																																				ol347					ol373		is415							110	1	255	255		so2443	so2534							0
-st236	236	3				1	1						1																																					ol69		is76												so2378	so2534	1	243					0
-st237	237	9	THRILL OF THE HUNT								1																																		ol383					ol377		is456												so2300	so2534							0
-st238	238		NIGHTMARE					1	1																																				ol348							is67							115	109	255	96	255	so2365	so2534							0
-st239	239		LIONHEART									1																																	ol539					ol444														so4927	so4926							0
-st240	240		IDOL OF SCOSGLEN														1																																			is67							110	74	255	144	144	so4822	so4829						146	0
-st241	241	7	BLOODY MARY				1																																						ol351					ol352		is413												so2486	so2534							0
-st242	242	7	PAGAN HEART				1																																						ol353					ol354		is414							75	1	144	144	255	so2486	so2534							0
-st243	243		WARP FIELD AURA																				1																						ol434					ol69		is68							60	102	128			so0	so0							0
-st244	244	3				1	1						1																																					ol69		is76												so2387	so2534	1	544				39791	0
-st245	245		GENERIC MORPH AURA				1																																						ol317					ol317														so2387	so2534							0
-st246	246		BALEFIRE																																										ol505					ol505		is74												so0	so0							0
-st247	247		WEAKNESS NOVA				1									1																													ol167					ol337		is39							50	1			255	so2443	so2534							0
-st248	248		HAMSTRING				1																																													is66							105	20	144	255	255	so2511	so2534							0
-st249	249						1				1						1																																			is36							33	102	255	255		so2378	so2534							0
-st250	250		DAZZLE					1	1																																				ol444					ol69		is36							40	1	255	128		so2369	so2534							0
-st251	251		SPIRIT OF VENGEANCE																																										ol465	ol466						is329												so0	so0							0
-st252	252		TOTEMIC GUARDIAN																																															ol444		is250												so0	so0							0
-st253	253	3	COW DISGUISE			1	1					1	1			1	1				1																					1	1										14						255	73	255	255	192	so2346	so2346	1	430					0
-st254	254		TITAN STRIKE				1							1			1																																			is359							105	74	255	144	144	so453	so2534							0
+st0	0		No state [none]																																																													so0	so0							0
+st1	1		Frozen (hardcoded) [freeze]																													1		1	1	1									ol316						ol315								90	108	255	255	255	so365	so0							0
+st2	2		Poisoned (hardcoded): applied to targets by Venomous Spirit (sk928), Venomous Spirit (sk1002); removed when using Rejuvenation Potion, Full Rejuvenation Potion, Minor Healing Potion +10 more; applied by pr205 on 18 MonProp [poison]																																		1	1												ol274									80	104	128	255	128	so376	so0							0
+st3	3		Resist Fire aura: aura of Resist Fire (sk100), sk506; stat is39 Fire Resist +#% [resistfire]				1				1							1																											ol3					ol2		is39												so2367	so0							0
+st4	4		Resist Cold aura: aura of Resist Cold (sk105), sk499; stat is43 Cold Resist +#% [resistcold]				1				1									1																									ol5					ol4		is43												so2366	so0							0
+st5	5		Resist Lightning aura: aura of Resist Lightning (sk110), sk522; stat is41 Lightning Resist +#% [resistlight]				1				1								1																										ol7					ol6		is41												so2368	so0							0
+st6	6		unused (vanilla resistmagic, no references) [resistmagic]																																																													so0	so0							0
+st7	7		Player corpse (hardcoded) [playerbody]																																																													so0	so0							0
+st8	8		Salvation aura: aura of Salvation (sk125), Nephalem Weapons (sk607); applied by pr205 on 6 MonProp; stat is41 Lightning Resist +#% [resistall]				1				1							1	1	1																									ol9	ol10				ol8	ol362	is41												so2369	so2534							0
+st9	9		Amplify Damage effect on target: buff of Bane (sk424); also applied to targets by Amplify Damage (sk66), sk146; stat is36 Damage Reduced by #% [amplifydamage]					1																																					ol128					ol69		is36												so2445	so0							0
+st10	10		State from items / monster mods: applied by pr205 on 3 MonProp, 1 CubeMain					1	1																	1	1	1	1																ol155					ol154														so2358	so2534							0
+st11	11		Chilled (hardcoded cold slow): applied by pr205 on 12 MonProp; stat is67 [velocitypercent] [cold]											1																																						is67							90	108	150	215	255	so365	so0							0
+st12	12		Inferno (hardcoded) [inferno]		1																																																											so0	so0							0
+st13	13		Force Blast buff: buff of Force Blast (sk660); also applied to targets by Iceburst (sk985), Iceburst (sk1260)																					1																					ol523														13	13	64	64	255	so4896	so2534							0
+st14	14		Vessel of Judgement buff: self state of Vessel of Judgement (sk446), sk1041 (monster skill of Ghost of Kabraxis), Vessel of Retribution (sk1271)																																										ol396																			so2377	so2534						146	0
+st15	15		Pounce buff: buff of Pounce (sk318), Great Hunt (sk320), Pounce (sk1157); stat is67 [velocitypercent]																																										ol167							is67												so2413	so2534							0
+st16	16		Blood Fury aura: aura of sk1119; also set by Blood Fury (sk839); applied by pr205 on 1 UniqueItems, 6 MonProp (e.g. I Am Rich); stat is329 +#% to Fire Spell Damage				1																																						ol76					ol75		is329							55	100	255	128	128	so2474	so2534							0
+st17	17		Blood Hatred buff: self state of Blood Hatred (sk352); required state for skills Earthquake (sk973); applied by pr205 on 3 MonProp; stat is74 Replenish Life +#						1		1					1																													ol294							is74												so2511	so2534							0
+st18	18		Skill move (hardcoded) [skill_move]																																																													so0	so0							0
+st19	19		sk45 effect on target: applied to targets by sk45; stat is35 Magic Damage Reduced by #																																										ol493					ol493		is35							60		128	144	255	so2368	so2534							0
+st20	20		Bloodbath buff: self state of Bloodbath (sk65); applied by pr205 on 3 MonProp; stat is348 Bloodbath stat (sk65 aura, state st20)								1					1																													ol294							is348							65	1	255	128	128	so478	so2534							0
+st21	21		Stunned (hardcoded) [stunned]																																										ol148																			so0	so0							0
+st22	22		Rapture buff: self state of Rapture (sk447), Rapture (sk819); stat is68 [attackrate]																																										ol80							is68												so422	so2534							0
+st23	23		Dim Vision effect on target: applied to targets by Dim Vision (sk71); applied by pr205 on 3 MonProp [dimvision]					1																																					ol129					ol69														so2469	so0							0
+st24	24		Slowed: applied to targets by sk173 (monster skill of Arach, Sand Fisher +3 more), sk234 (monster skill of Plague Poppy) [slowed]																																																													so0	so0							0
+st25	25		sk1107 buff: buff of sk1107; also applied to targets by sk651, sk989, sk1220 (monster skill of The Void (trap)), sk1245 (monster skill of Mendeln, Apprentice of Rathma); applied by pr205 on 13 MonProp; stat is507 On-kill curse token																																										ol275							is507							140	73	255			so2388	so2534							0
+st26	26		Liche Form buff: self state of Liche Form (sk1158); applied by pr205 on 6 MonProp; stat is25 Enhanced Weapon Damage +#%																																										ol455	ol454						is25												so4851	so2534						146	0
+st27	27		Taunt effect on target: applied to targets by Taunt (sk137) [taunt]					1							1	1																													ol77																			so2486	so0							0
+st28	28		sk149 passive: passive state of sk149																																																								37	32	128	196	255	so0	so0							0
+st29	29		Unseelie Curse effect on target: applied to targets by Unseelie Curse (sk476); stat is74 Replenish Life +#									1																																						ol311		is74							160	40			30	so4783	so2534							0
+st30	30		sk46 aura: aura of sk46, sk661; stat is25 Enhanced Weapon Damage +#%				1									1																													ol433							is25												so0	so0							0
+st31	31		Asterism passive: passive state of Asterism (sk1250)																																										ol544	ol545													170	73	255			so0	so0							0
+st32	32	5	Ecstatic Frenzy buff: self state of Ecstatic Frenzy (sk324); applied by pr205 on 3 MonProp; stat is67 [velocitypercent]													1									1																				ol83					ol83		is67												so4821	so2534							0
+st33	33		Firedance buff: buff of Firedance (sk455); stat is329 +#% to Fire Spell Damage																																										ol516					ol516		is329							20	1	255	192	192	so2579	so2534							0
+st34	34	3	sk1137 form (morph into Sand Maggot Young): applied to targets by sk1137 (monster skill of Brachyceran); shapeshift: looks like monster Sand Maggot Young (hcIdx 2021); stat is25 Enhanced Weapon Damage +#%			1						1	1			1																										1	1							ol444	ol444	is25		7					50	1	255	255	192	so453	so2534	1	2021					0
+st35	35		sk1151 buff: self state of sk1151									1																																	ol534					ol533									140	73				so4803	so2534							0
+st36	36		Thorns aura: aura of Thorns (sk103), sk549 (monster skill of Duriel); applied by pr205 on 3 MonProp [thorns]				1																																						ol19	ol20													150	7		255		so2372	so0							0
+st37	37		Conviction aura: aura of Conviction (sk290); stat is25 Enhanced Weapon Damage +#%				1																																													is25												so0	so0							0
+st38	38		sk1305 aura: aura of sk1305; also set by sk907 (hireling skill: Rogue Scout), sk908 (hireling skill: Desert Mercenary), sk909 (hireling skill: Eastern Sorceror), sk910 (hireling skill: Barbarian); stat is110 Poison Length Reduced by #%				1																																											ol303		is110												so2358	so2534							0
+st39	39		Backstab buff: buff of sk148; also set by Backstab (sk1255); stat is182 Total Character Defense = 0														1																																			is182												so0	so0							0
+st40	40		Burning Veil aura: aura of Burning Veil (sk109); also applied to targets by sk861				1									1																													ol298					ol460									124	100	255	192	128	so0	so0							0
+st41	41		Lion Stance aura: aura of Lion Stance (sk357); stat is25 Enhanced Weapon Damage +#%				1				1					1																													ol385							is25												so2521	so0							0
+st42	42		Concentration aura: aura of Concentration (sk113), sk547; stat is25 Enhanced Weapon Damage +#% [concentration]				1				1					1																													ol103	ol104						is25												so2355	so0							0
+st43	43		Symphony of Destruction buff: self state of Symphony of Destruction (sk442)																																										ol506				ol508															so4803	so2534							0
+st44	44		State from items / monster mods: applied by pr205 on 1 MonProp																																										ol527					ol528									250	73				so4783	so2534							0
+st45	45		Chronofield buff: buff of Chronofield (sk619); stat is67 [velocitypercent]																																										ol487	ol410				ol487		is67							45	108	128	128	255	so2439	so2534							0
+st46	46		Hounfor buff: buff of Hounfor (sk118)																																																													so0	so0							0
+st47	47		Bear Stance aura: aura of Bear Stance (sk359); stat is359 #% Bonus to Strength				1				1	1				1	1																												ol386							is359												so2487	so0							0
+st48	48		Snake Stance aura: aura of Snake Stance (sk358); stat is57 +# to Minimum Poison Damage				1				1																																		ol387							is57												so2511	so0							0
+st49	49		Fanaticism aura: aura of Fanaticism (sk122), sk548; stat is68 [attackrate] [fanaticism]				1				1				1	1																													ol116	ol117						is68												so0	so0							0
+st50	50		Redemption aura: self state / aura of Redemption (sk124), Pagan Rites (sk388) [redemption]				1																																						ol361					ol361														so2486	so2534							0
+st51	51		Eagle Stance aura: aura of Eagle Stance (sk360); stat is74 Replenish Life +#				1				1																																		ol388							is74												so2493	so0							0
+st52	52		Rust Storm effect on target: applied to targets by Rust Storm (sk531); applied by pr205 on 9 MonProp; stat is31 +# Defense																						1																											is31							115	101	255	128	64	so0	so0							0
+st53	53	10	Converted monster (hardcoded) [conversion]					1	1																					1															ol124						ol439													so2377	so0							0
+st54	54		Uninterruptable (hardcoded) [uninterruptable]																																																			7										so0	so0							0
+st55	55		sk31 aura: aura of sk31; also applied to targets by sk1304				1																																						ol498					ol498														so2364	so0							0
+st56	56		Terror effect on target: applied to targets by Terror (sk77), Psychic Scream (sk645), Cold Fear (sk805), Cold Fear (sk997) [terror]					1																																					ol132					ol69														so2477	so0							0
+st57	57	2	Black Mass buff: buff of Black Mass (sk592); stat is338 #% Avoid Damage																																																	is338							125	105	255	128	255	so0	so0							0
+st58	58		Fortress buff: self state of Fortress (sk368); stat is181 [fade]									1																																								is181							85	1	255	128		so0	so2534							0
+st59	59		sk734 effect on target: applied to targets by sk734 (monster skill of Shadow Warrior), sk1200 (monster skill of Soul of Greed); applied by pr205 on 1 MonProp; stat is0 +# to Strength				1																																						ol446					ol69		is0							50	1	255	128	156	so9	so2534							0
+st60	60		Decrepify effect on target: applied to targets by Decrepify (sk87); stat is170 [skill_decrepify] [decrepify]					1																1																					ol136					ol69		is170												so2468	so0							0
+st61	61		Lower Resist effect on target: buff of Mythal (sk114), Mythal (sk399); also applied to targets by Lower Resist (sk91), Fairy Ring (sk310), Starfire (sk974), Obliteration (sk1252); stat is41 Lightning Resist +#% [lowerresist]					1																		1	1	1	1																ol137					ol69		is41												so0	so0							0
+st62	62		Open Wounds bleeding (hardcoded) [openwounds]							1																											1																											so0	so0					85		0
+st63	63		Hymn buff: buff of Hymn (sk450); stat is208 +# Life on Striking																																															ol448	ol449	is208							80	22	255	174	128	so2353	so2534							0
+st64	64		Beacon buff: self state of Beacon (sk604), sk1173 (monster skill of Arihan, High Priest of the Triune); applied by pr205 on 1 MonProp																																										ol422																			so4790	so2534						146	0
+st65	65		Shamanic Trance buff: self state of Shamanic Trance (sk609), Shamanic Trance (sk893); stat is411 Vindicate internal stat													1																													ol490					ol489		is411							25	1	255	128	128	so2511	so2534							0
+st66	66		Broadside buff: self state of Broadside (sk345); stat is181 [fade]									1					1																																			is181							90	1		128	255	so0	so2534							0
+st67	67		sk584 aura: aura of sk584; stat is36 Damage Reduced by #%				1				1						1																																			is36							33	109	255		255	so2378	so2534							0
+st68	68		State from items / monster mods: applied by pr205 on 57 MonProp																																																								36	20		255	255	so0	so0							0
+st69	69		Wolf Stance aura: aura of Wolf Stance (sk356); also set by Crane Stance (sk881); stat is68 [attackrate]				1				1																																		ol388							is68												so2493	so0							0
+st70	70		Lightning Shield aura: aura of Lightning Shield (sk669); stat is128 Attacker Takes Lightning Damage of #				1																																						ol450					ol451		is128							75	1	81	81	255	so2493	so2534							0
+st71	71		Passive marker state: passive state of Defensive Harmony (sk321), Way of the Phoenix (sk335), Living Flame (sk452), Blessed Life (sk649) +1 more; stat is433 Passive marker stat, sets state st71																																																	is433												so0	so0							0
+st72	72		Passive marker state: passive state of Balance (sk323), Way of the Spider (sk331), Circle of Life (sk393), Famine (sk410) +1 more; buff of sk1170; stat is434 Passive marker stat, sets state st72/st181/st220																																																	is434												so0	so0							0
+st73	73		Passive marker state: passive state of Wild and Free (sk325), Embalming (sk422), Solstice and Equinox (sk448), Vengeful Power (sk466) +2 more; stat is435 Passive marker stat, sets state st73																																																	is435												so0	so0							0
+st74	74		State from items / monster mods: applied by pr205 on 5 UniqueItems, 6 Runes (e.g. Bartuc's Curse, Death's Bellringer +4 more); stat is36 Damage Reduced by #%																																										ol128					ol69		is36												so2445	so0							0
+st75	75		Faerie Fire buff: self state of Faerie Fire (sk611)																																										ol10					ol8														so2353	so2534						146	0
+st76	76		Scourge buff: self state of Scourge (sk435)																																										ol427					ol413														so0	so0							0
+st77	77		War Spirit buff: self state of War Spirit (sk644), sk1135 (monster skill of Archon, Crimson Archon +3 more)																																										ol428	ol429				ol430									35	1	255	255	128	so2346	so2534						146	0
+st78	78		Phase Bomb effect on target: applied to targets by sk82, Phase Bomb (sk624), sk1292; applied by pr205 on 3 MonProp; stat is39 Fire Resist +#%																																										ol471					ol337		is39							88	106	128	255	255	so2442	so2534							0
+st79	79		Passive marker state: passive state of Plague (sk428), Curare (sk601), Force of Nature (sk610), Death Ward (sk615) +3 more; stat is416 Passive marker stat, sets state st79								1																																									is416												so0	so0							0
+st80	80		Takedown aura: self state / aura of Takedown (sk316); stat is171 Total Character Defense Plus #%				1										1																																			is171							110	49	255	255	64	so0	so0							0
+st81	81		Pestilence buff: self state of Pestilence (sk250)							1																																											7	4										so0	so0					90	145	0
+st82	82		Shadow Refuge aura: self state / aura of Shadow Refuge (sk332), Tantrum (sk890); applied by pr205 on 3 MonProp; stat is67 [velocitypercent]				1																																													is67							95	40	255	128	64	so2356	so2534							0
+st83	83	2	Passive marker state: passive state of Dragonlore (sk305), Perfect Being (sk350), Ancient Blood (sk367), Dragonfire Oil (sk418) +3 more; stat is436 Passive marker stat, sets state st83								1																																									is436												so0	so0							0
+st84	84	10	sk849 effect on target: applied to targets by sk849, sk1172 (monster skill of Arihan, High Priest of the Triune); applied by pr205 on 3 MonProp; stat is34 Damage Reduced by #																																										ol439							is34							140	34		255		so2369	so2534							0
+st85	85		No mana regeneration (hardcoded) [nomanaregen]		1																																																											so0	so0							0
+st86	86	1	Just hit (hardcoded hit-recovery flag) [justhit]		1																																																											so0	so0							0
+st87	87		Lightning Arena buff: self state of Lightning Arena (sk236); applied by pr205 on 3 MonProp																																										ol211	ol212													44	1	64	192	255	so0	so2534					90	146	0
+st88	88		sk801 effect on target: applied to targets by sk801 (monster skill of Chimaera Trap); stat is507 On-kill curse token																																										ol454	ol459					ol333	is507							5	1	255	255	255	so0	so2534							0
+st89	89		Colosseum buff: buff of Colosseum (sk430); stat is25 Enhanced Weapon Damage +#%					1																	1																				ol128						ol502	is25							20	1		128	255	so1943	so2534							0
+st90	90		Blue tint (cosmetic): applied by pr205 on 9 MonProp [blue]											1																																													100	108	150	215	255	so0	so0							0
+st91	91		Red tint (cosmetic): applied by pr205 on 1 UniqueItems, 49 MonProp (e.g. Goetia Plate) [red]																																																								70	100	255	178	64	so0	so0							0
+st92	92		Death delay (hardcoded) [death_delay]																																																													so0	so0							0
+st93	93		sk727 aura: aura of sk727, sk1174 (monster skill of Primus' Messenger), sk1234; also set by sk1040 (monster skill of Light Elemental, Fire Elemental +3 more); stat is74 Replenish Life +#				1				1	1																																	ol445							is74							105	40	64	128	255	so2353	so0							0
+st94	94		Mana Pulse buff: self state of sk268 (monster skill of Moon Lord, Night Lord +10 more), Mana Pulse (sk1262); stat is169 [skill_frenzy]																																											ol163						is169												so0	so0							0
+st95	95		Feral Strike buff: self state of Feral Strike (sk887); required state for skills Ravage (sk886), Thorn Field (sk888), Thorn Field (sk913); applied by pr205 on 6 MonProp; stat is67 [velocitypercent]									1																																	ol303	ol335	ol334					is67							105	34	128	255	255	so2346	so2534							0
+st96	96		Revived monster (hardcoded): applied by pr205 on 3 MonProp [revive]																													1	1			1																	15						85	15		128	255	so0	so0							0
+st97	97	3	Morph into Sorceress: shapeshift: looks like player class Sorceress; applied by pr205 on 11 Runes (e.g. Hierodule)										1																													1								ol29														so0	so0	2	1					0
+st98	98		Source unit link (hardcoded) [sourceunit]																													1	1																				4	2										so0	so0							0
+st99	99		Corpse redeemed (hardcoded) [redeemed]																													1	1	1		1																	10			sk124								so2388	so0							0
+st100	100		unused (vanilla healthpot; healing potions now use st191)																																																													so0	so0							0
+st101	101		sk53 effect on target: applied to targets by sk53																																		1	1							ol427					ol274									20	105	192	255	192	so376	so2534							0
+st102	102		Just used a portal (hardcoded) [just_portaled]																																																													so0	so0							0
+st103	103		sk106 buff: buff of sk106 (monster skill of Sunless Reveler)																							1	1	1	1																ol166														70	102	255	255		so2358	so2534							0
+st104	104		Corpse not drawn (hardcoded) [corpse_nodraw]																													1	1	1		1																												so0	so0							0
+st105	105		Alignment change (hardcoded) [alignment]																												1	1	1																															so0	so0							0
+st106	106		unused (vanilla manapot, no references)																																																													so0	so0							0
+st107	107		Shattered corpse (hardcoded) [shatter]																													1	1	1	1	1																												so0	so0							0
+st108	108		Warp sync (hardcoded) [sync_warped]				1																								1																																	so0	so0							0
+st109	109		Conversion save (hardcoded) [conversion_save]																																																													so0	so0							0
+st110	110		Pregnant - spawns monster on death (hardcoded) [pregnant]																																										ol256									10										so0	so0							0
+st111	111		sk995 buff: buff of sk995; stat is333 -#% to Enemy Fire Resistance																																										ol398					ol69		is333							25	1	255	128		so0	so0							0
+st112	112		Exorcism effect on target: applied to targets by Exorcism (sk637)																																										ol397														95	100	255	178	64	so1943	so2534							0
+st113	113		Tainted Blood aura: aura of sk1297; also set by Tainted Blood (sk441); stat is74 Replenish Life +#				1																														1	1							ol415							is74												so376	so2534							0
+st114	114		sk280 buff: buff of sk280; also applied to targets by sk1270 (monster skill of Succubus, Vile Temptress +9 more)					1	1																																				ol223																			so0	so0							0
+st115	115		Burning (hardcoded) [burning]																																										ol224																			so0	so0							0
+st116	116		Nova Charge buff: self state of Nova Charge (sk465), sk1231 (monster skill of Disguised Edyrem)																																										ol207	ol208													40	1	192	192	255	so0	so2534						146	0
+st117	117		State from items / monster mods: applied by pr205 on 1 UniqueItems, 9 MonProp (e.g. Spire of Sarnakyle)																																																								70	69	255	128		so0	so0							0
+st118	118		Corpse not selectable (hardcoded) [corpse_noselect]																												1	1	1			1																												so0	so0							0
+st119	119		Path of Flames buff: self state of Path of Flames (sk983)																																										ol211	ol212													44	1	255	192	64	so0	so2534						146	0
+st120	120		Moonstrike buff: self state of Moonstrike (sk471); stat is7 +# to Life													1																													ol424							is7							10	1	144	144	255	so1943	so2534							0
+st121	121	8	Skill cooldown timer (hardcoded) [skilldelay]																																																													so0	so0							0
+st122	122		sk738 buff: buff of sk738; stat is150 Slows Target by #%								1																																		ol365							is150							20	1	255	192	192	so0	so0							0
+st123	123		Iron Shield buff: buff of sk135; also set by Iron Shield (sk1149); stat is76 Increase Maximum Life #%								1																																		ol366							is76							20	1	255	192	192	so0	so0							0
+st124	124	3	Deathlord form (morph into Onyx Knight): self state / aura of Deathlord (sk415); shapeshift: looks like monster Onyx Knight (hcIdx 1275); stat is25 Enhanced Weapon Damage +#%			1	1					1	1				1																									1								ol413	ol337	is25							50	1	192	255	192	so4781	so2534	1	1275					0
+st125	125		Batstrike buff: self state of Batstrike (sk326); stat is321 Batstrike stat (sk326 aura, state st125)																																				1										ol441			is321	1	1										so0	so2534							0
+st126	126		State from items / monster mods: applied by pr205 on 2 UniqueItems, 1 Sets, 10 Runes, 30 MonProp (e.g. Whispers of Mirakodus, Until You Realise It Sucks +3 more); stat is212 Lioness skill level								1	1				1	1																																			is212							100	101	255	192	128	so0	so0							0
+st127	127		Greater Manifestations passive: passive state of Greater Manifestations (sk364), Wild and Free (sk965), Amatoxin (sk979); stat is445 +# to Maximum Barbarian Minions								1																																									is445												so0	so0							0
+st128	128		Armor shrine: stat is31 +# Defense [shrine_armor]														1																												ol59	ol57						is31												so0	so0							0
+st129	129		Combat shrine: stat is19 +# to Attack Rating [shrine_combat]												1	1																													ol60	ol57						is19												so0	so0							0
+st130	130		Lightning resist shrine: stat is41 Lightning Resist +#% [shrine_resist_lightning]																1																										ol61	ol58						is41												so0	so0							0
+st131	131		Fire resist shrine: stat is39 Fire Resist +#% [shrine_resist_fire]															1																											ol62	ol57						is39												so0	so0							0
+st132	132		Cold resist shrine: stat is43 Cold Resist +#% [shrine_resist_cold]																	1																									ol63	ol58						is43												so0	so0							0
+st133	133		Poison resist shrine: applied by pr205 on 1 MonProp; stat is45 Poison Resist +#% [shrine_resist_poison]																			1																							ol64	ol58						is45												so0	so0							0
+st134	134		Skill shrine [shrine_skill]																																										ol65	ol57							9	6										so0	so0							0
+st135	135		Mana regeneration shrine [shrine_mana_regen]																																										ol66	ol58																		so0	so0							0
+st136	136		Stamina shrine: stat is10 [stamina] [shrine_stamina]																		1																								ol67	ol58						is10												so0	so0							0
+st137	137		Experience shrine [shrine_experience]																																										ol68	ol57																		so0	so0							0
+st138	138		sk741 buff: buff of sk741, sk743; stat is36 Damage Reduced by #%								1																																		ol368							is36							20	1	255	192	192	so0	so0							0
+st139	139		Moon Queen passive: passive state of Moon Queen (sk307), Moon Queen (sk756); applied by pr205 on 3 MonProp																																																						tors	dblu	30	1	128	128	255	so4783	so0							0
+st140	140	3	sk490 form (morph into Bear): self state of sk490 (hireling skill: Desert Mercenary); shapeshift: looks like monster Bear (hcIdx 431)			1							1			1	1																										1										14											so2346	so2346	1	431					0
+st141	141		sk1051 passive: passive state of sk1051; self state of sk1134																																																													so0	so0							0
+st142	142		Change class (hardcoded) [changeclass]																																																		5											so0	so0							0
+st143	143		sk1194 aura: aura of sk1194; also set by sk47; stat is74 Replenish Life +#				1																																											ol519		is74												so0	so2534							0
+st144	144	3	Rathma's Chosen buff: self state of Rathma's Chosen (sk614), sk657 (monster skill of Nihlathak), sk771; stat is110 Poison Length Reduced by #%													1																													ol406					ol69		is110							200	73	255			so4852	so2534							0
+st145	145		Queen of Blades buff: self state of Queen of Blades (sk328), Queen of Blades (sk919)																																										ol218					ol213														so0	so2534						146	0
+st146	146		Invisible (hardcoded) [invis]																																																		12	8										so0	so0							0
+st147	147		Kraken Stance aura: aura of Kraken Stance (sk479); applied by pr205 on 3 MonProp; stat is34 Damage Reduced by #				1				1																																		ol388							is34												so2524	so0							0
+st148	148		sk742 buff: buff of sk742 (monster skill of Duriel, the Lord of Pain); stat is25 Enhanced Weapon Damage +#%								1																																		ol369							is25							20	1	255	192	192	so0	so0							0
+st149	149		sk1150 effect on target: applied to targets by sk1150; required state for skills Holybolt (sk1147), Arcane Blast (sk1148), Iron Shield (sk1149)								1	1																																	ol548																			so0	so0							0
+st150	150		unused (no references)							1																																											11											so0	so0					89		0
+st151	151		Ultimative passive: passive state of Ultimative (sk1049); stat is190 Ultimative passive marker																																																	is190												so0	so0							0
+st152	152		Elfin Weapons passive: passive state of Elfin Weapons (sk384), Elfin Weapons (sk815)																																																													so0	so0							0
+st153	153		Jitan's Gate buff: buff of sk112, Jitan's Gate (sk829); stat is25 Enhanced Weapon Damage +#%	1													1																												ol475					ol475		is25	2				armo	lblu	30	1	128	128	255	so501	so365							0
+st154	154		Recycled corpse (hardcoded) [recycled]																													1	1	1		1																												so0	so0							0
+st155	155		Bacchanalia passive: passive state of Bacchanalia (sk315); stat is268 Bacchanalia bonus: boosts Lava Pit / Balefire / Bloodstorm / Magic Mis																																																	is268					weap	cred						so4820	so0							0
+st156	156		Unreferenced state: stat is171 Total Character Defense Plus #%						1																1																				ol213							is171												so0	so0							0
+st157	157	3	Morph into Druid: shapeshift: looks like player class Druid; applied by pr205 on 3 UniqueItems, 4 Runes (e.g. Rag Queen, Shamanka +2 more)			1							1																													1								ol29														so0	so0	2	5					0
+st158	158		sk641 effect on target: applied to targets by sk641, sk1219 (monster skill of The Void (trap)), sk1246 (monster skill of Rathma, Disciple of Trag'Oul); stat is507 On-kill curse token																																										ol540							is507							140	73	255			so2388	so2534							0
+st159	159		sk298 aura: aura of sk298; stat is441 +# to Maximum Necromancer Minions				1																																						ol372							is441												so2446	so0							0
+st160	160	3	Baneblade aura: self state / aura of Baneblade (sk621); graphics: looks like player class Sorceress; stat is25 Enhanced Weapon Damage +#%				1					1				1	1																												ol496					ol332	ol311	is25					tors	dblu	50	73	192	192	255	so4783	so2534	2	1					0
+st161	161	3	Superbeast form (morph into Malthael): self state of Superbeast (sk34), Superbeast (sk617), Superbeast (sk932), sk1285; shapeshift: looks like monster Malthael (hcIdx 1220); applied by pr205 on 2 UniqueItems (e.g. Hovering Dame, (Secret) / The Grizzly); stat is329 +#% to Fire Spell Damage			1							1			1																													ol111	ol112	ol254			ol337		is329							82	73	255	144	255	so4713	so2534	1	1220					0
+st162	162		sk55 effect on target: applied to targets by sk55 (monster skill of Mahasattva); required state for skills Darker Summoning (sk1159)																							1	1	1	1																														150	69	255			so1076	so2534							0
+st163	163		Graveyard buff: self state of Graveyard (sk648), Liche Form (sk1218), Euphoria (sk1272); applied by pr205 on 1 CubeMain; stat is25 Enhanced Weapon Damage +#%																																										ol455	ol454						is25												so4851	so2534						146	0
+st164	164		sk1043 aura: aura of sk1043				1																																																				10		255	255	255	so0	so0							0
+st165	165		Set bonus state 1 (hardcoded) [itemset1]																																																													so0	so0							0
+st166	166		Set bonus state 2 (hardcoded) [itemset2]																																																													so0	so0							0
+st167	167		Set bonus state 3 (hardcoded) [itemset3]																																																													so0	so0							0
+st168	168		Set bonus state 4 (hardcoded) [itemset4]																																																													so0	so0							0
+st169	169		Set bonus state 5 (hardcoded) [itemset5]																																																													so0	so0							0
+st170	170		Set bonus state 6 (hardcoded) [itemset6]		1																																																											so0	so0							0
+st171	171		Runeword (hardcoded) [runeword]		1																																																											so0	so0							0
+st172	172		Rest in peace - no corpse (hardcoded) [restinpeace]																													1	1			1								1									17		ml173									so2388	so0							0
+st173	173		Corpse explosion (hardcoded) [corpseexp]																													1	1	1		1								1									18		ml115									so2458	so0							0
+st174	174		Whirlwind buff: self state of Spin to Win (sk27), Danse Macabre (sk68), Whirlwind (sk151), Harvest (sk786) +1 more; applied by pr205 on 1 UniqueItems (e.g. Dervish of Aranoch) [whirlwind]																																										ol167																			so0	so0							0
+st175	175		Full set bonus glow: applied by pr205 on 39 Sets, 22 MonProp (e.g. Pantheon, Celestia's Myth +37 more) [fullsetgeneric]																																										ol25																			so0	so0							0
+st176	176	3	sk262 form (morph into FLYING POLAR BUFFALO ERROR): applied to targets by sk262 (monster skill of Soul of Pride); shapeshift: looks like monster FLYING POLAR BUFFALO ERROR (hcIdx 149)			1							1																																					ol30														so0	so0	1	149					0
+st177	177		Demon Blood buff: buff of sk281, sk287, sk294, Demon Blood (sk295) +4 more; also set by Dragon Wyrms (sk439), sk1212								1																																																					so0	so0							0
+st178	178		Superbeast buff: self state of Superbeast (sk843), sk1168 (monster skill of MarcoNecroX (Secret Boss)), sk1197; applied by pr205 on 3 MonProp; stat is25 Enhanced Weapon Damage +#%													1																													ol111	ol112	ol254			ol337		is25							80	73	255	96	255	so4713	so2534							0
+st179	179		Crane Stance effect on target: applied to targets by Crane Stance (sk881); stat is25 Enhanced Weapon Damage +#%				1				1					1																													ol385							is25												so2527	so0							0
+st180	180		sk61 aura: self state / aura of sk61 (monster skill of Ash Troll, Sewer Troll +1 more), sk84; stat is338 #% Avoid Damage				1									1																													ol497							is338												so0	so0							0
+st181	181		Stormlord passive: passive state of Stormlord (sk445); buff of sk1045, sk1081; also set by Slayer (sk444), Shadowform (sk685); applied by pr205 on 65 MonProp; stat is434 Passive marker stat, sets state st72/st181/st220																																										ol318					ol318		is434							80	73	255			so0	so0							0
+st182	182		Flash buff: self state of Flash (sk807)																																										ol305	ol304													115	108			255	so0	so0							0
+st183	183	3	Dragonknight form (morph into Dragon Oath): self state of Dragonknight (sk618); shapeshift: looks like monster Dragon Oath (hcIdx 2108)			1							1																																ol111	ol112	ol254			ol84									82	73	255	144	255	so4938	so4939	1	2108					0
+st184	184	3	sk69 form (morph into Pig!): applied to targets by sk69 (monster skill of Porkchop); shapeshift: looks like monster Pig! (hcIdx 1747)			1		1					1																													1								ol69														so1635	so2534	1	1747					0
+st185	185		Hyena Strike buff: buff of Hyena Strike (sk317); also set by sk504, Lifeblood (sk626), Lifeblood (sk814), Lifeblood (sk923) +2 more; stat is74 Replenish Life +#																																										ol520					ol519		is74												so0	so2534							0
+st186	186		State from items / monster mods: applied by pr205 on 1 UniqueItems, 1 Sets (e.g. The Ancient Repositories, All Is One / [Community Tribute Set])																																										ol160					ol159														so2443	so2534							0
+st187	187	6	Elixir of Power effect: effect of using Elixir of Power (0g7); stat is127 +# to All Skills				1																																						ol339					ol338	ol340	is127												so2443	so2534							0
+st188	188	6	Elixir of Concentration effect: effect of using Elixir of Concentration (et1); stat is409 #% Bonus to Buff/Debuff/Cold Skill Duration				1																																						ol339					ol338	ol340	is409												so2443	so2534							0
+st189	189	3	Treewarden Form (morph into Treewarden): self state / aura of Treewarden Form (sk391); required state for skills Pummel (sk392), Wildfire (sk394), Idol of Scosglen (sk395); shapeshift: looks like monster Treewarden (hcIdx 1687); applied by pr205 on 1 UniqueItems (e.g. The King of Ents); stat is25 Enhanced Weapon Damage +#%			1	1					1	1			1																										1								ol311	ol311	is25							50	1	192	255	192	so453	so2534	1	1687					0
+st190	190		Spellbind buff: buff of Spellbind (sk98), Uldyssian's Time Freeze (sk248), Spellbind (sk478), Spellbind (sk588) +1 more; also set by sk538 (monster skill of Gargoyle Warrior, Mountain Defender +5 more); stat is74 Replenish Life +#																																															ol311		is74							105	74	255	64	64	so453	so2534							0
+st191	191		Healing potion effect: effect of using Rejuvenation Potion (rvs), Full Rejuvenation Potion (rvl), Minor Healing Potion (hp1) +9 more; stat is74 Replenish Life +#				1																																						ol27					ol26		is74												so0	so2534							0
+st192	192	6	Elixir of Love effect: effect of using Elixir of Love (0g8); stat is87 Reduces all Vendor Prices #%				1																																						ol339					ol338	ol340	is87												so2443	so2534							0
+st193	193		Gift of Inner Fire aura: aura of Gift of Inner Fire (sk511), sk539 (monster skill of Trained Cougar); also set by Inner Fire (sk1003); stat is74 Replenish Life +#				1																																						ol27					ol26		is74							75	1	255	178	64	so2477	so2534							0
+st194	194		Gift of the Wild aura: aura of Gift of the Wild (sk513); also set by Mark of the Wild (sk1013), Mark of the Wild (sk1023); stat is25 Enhanced Weapon Damage +#%				1									1																													ol255					ol229		is25							75	1	255	255	144	so2527	so2534							0
+st195	195		Dark Power aura: aura of Dark Power (sk687), sk1178				1									1																													ol300																			so0	so2534							0
+st196	196		Bloodlust aura: aura of Bloodlust (sk96), Bloodlust (sk99), Bloodlust (sk600)				1									1																													ol298					ol460									50	1	255	192	128	so0	so2534							0
+st197	197		Sacred Armor aura: self state / aura of sk251 (monster skill of Disguised Edyrem), Sacred Armor (sk449), Conquest (sk688), Demiurge (sk1274) +1 more; applied to targets by sk598; stat is34 Damage Reduced by #				1										1																												ol341					ol342		is34							100	73	64	172	255	so2378	so4929							0
+st198	198		Cautious Strike aura: self state / aura of Cautious Strike (sk690); stat is36 Damage Reduced by #%				1										1																																			is36							100	1	128	128	255	so2521	so2534							0
+st199	199		Raven Heart aura: self state / aura of Raven Heart (sk570); stat is331 +#% to Cold Spell Damage				1																																						ol324					ol325		is331							255	73	128	255	128	so3338	so2534							0
+st200	200		sk483 effect on target: applied to targets by sk483, sk775, sk961; stat is420 Solar Flare flag																																										ol308							is420												so0	so0							0
+st201	201	3	Tiefling Form (morph into Tiefling): self state of Tiefling Form (sk329); shapeshift: looks like monster Tiefling (hcIdx 2107); stat is329 +#% to Fire Spell Damage			1							1			1																													ol538	ol507				ol537		is329							2	73	128	255	128	so4713	so2534	1	2107					0
+st202	202		Miasma effect on target: passive state of sk1287; buff of sk1287; also applied to targets by Miasma (sk468), sk1229; stat is119 #% Bonus to Attack Rating					1																																					ol518					ol69		is119							110	105		128	255	so0	so2534							0
+st203	203		Banish curse: curse from Banish (sk563); stat is36 Damage Reduced by #%					1	1																																				ol299					ol69		is36							110	1	32	144	255	so2477	so2534							0
+st204	204		Doom curse: curse from Doom (sk330), sk795, sk971					1	1																																				ol363														110	100	255	64		so2486	so2534							0
+st205	205		Poison Flash buff: self state of Poison Flash (sk223), Poison Flash (sk396)																																										ol314	ol313													115	104	64	255	64	so0	so0							0
+st206	206		Passive marker state: passive state of Mountain King (sk370), Symbol of Esu (sk594), Shadow Dancer (sk1254), Feed the Pack (sk1265) +1 more; stat is359 #% Bonus to Strength								1					1																																				is359							51	1	255	224	202	so0	so0							0
+st207	207	13	Goodberry effect: effect of using Goodberry (b@b); stat is74 Replenish Life +#				1																																						ol462	ol463				ol79		is74												so2681	so2534							0
+st208	208	5	Demonic Speed aura: self state / aura of Demonic Speed (sk565); stat is67 [velocitypercent]				1																		1																				ol502							is67							70	1	255	174	174	so2378	so2534							0
+st209	209		Gift of Vanquishing aura: aura of Gift of Vanquishing (sk514); also set by sk558 (hireling skill: Rogue Scout), Vanquish (sk698); stat is25 Enhanced Weapon Damage +#%				1									1																													ol322					ol323		is25							100	101	255	255		so3182	so2534							0
+st210	210		Demon Blood buff: buff of Demon Blood (sk297); stat is76 Increase Maximum Life #%																																										ol302							is76												so2474	so0							0
+st211	211		sk26 buff: self state of sk26 (monster skill of Hephasto The Armorer, Dark Vizjerei +7 more); applied by pr205 on 3 MonProp																																										ol167																			so0	so0							0
+st212	212		Unholy Armor aura: self state / aura of Unholy Armor (sk29), sk1188 (monster skill of Mendeln, Apprentice of Rathma, Soul of Envy); stat is34 Damage Reduced by #				1																																						ol328					ol329		is34							100	73	128	255	144	so2370	so2534							0
+st213	213		Venomous Aura buff: buff of Venomous Aura (sk299); stat is332 +#% to Poison Spell Damage																																										ol355							is332												so2482	so0							0
+st214	214		Passive marker state: passive state of Talon's Hold (sk412), Goodberry (sk591), Paragon (sk602), Way of the Gryphon (sk605) +1 more; stat is437 Passive marker stat, sets state st214								1																																									is437												so0	so0							0
+st215	215		Terror Strike aura: self state / aura of Terror Strike (sk431), Solar Flare (sk436); required state for skills Black Sleep (sk432), Lemures (sk433), Blood Thorns (sk434), Drakemaw (sk437) +2 more; applied by pr205 on 3 MonProp; stat is329 +#% to Fire Spell Damage				1					1					1																												ol303	ol335	ol334					is329							105	73	192	128	255	so2361	so2534							0
+st216	216		Fear Bomb Totem buff: buff of sk35; also set by Fear Bomb Totem (sk22), Mana Tide Totem (sk57), Elemental Totem (sk58), Death's Fury Totem (sk416) +8 more; applied by pr205 on 27 MonProp																																																								36	20	192	255	192	so0	so0							0
+st217	217		Thundergod buff: self state of Thundergod (sk646), Hoplite (sk1275)																																										ol370					ol371														so2444	so2534						146	0
+st218	218		Moonbeam aura: self state / aura of Moonbeam (sk306), sk1162 (monster skill of Chaos Knight, Soul Warrior +4 more); stat is36 Damage Reduced by #%				1																																													is36							110	100	144	212	255	so2391	so0							0
+st219	219		Gift of Celerity aura: aura of Gift of Celerity (sk510); also set by Celerity (sk496); effect of using Stamina Potion (vps); applied by pr205 on 9 MonProp; stat is67 [velocitypercent]				1																																											ol226	ol225	is67							55	102	255	255	96	so2378	so2534							0
+st220	220		State from items / monster mods: applied by pr205 on 12 MonProp; stat is434 Passive marker stat, sets state st72/st181/st220																																										ol318	ol422						is434							80	73			255	so2443	so2534							0
+st221	221		Hive buff: self state of Hive (sk470)																																										ol209	ol210													38	1	192	255	192	so0	so2534						146	0
+st222	222		Lioness passive: passive state of Lioness (sk319); stat is212 Lioness skill level									1				1	1																																			is212							40	1	255	192	168	so0	so0							0
+st223	223		Demon Blood aura: aura of Demon Blood (sk284); stat is74 Replenish Life +#				1				1																																									is74												so0	so0							0
+st224	224	6	Elixir of Experience effect: effect of using Elixir of Experience (ey2), Elixir of Greater Experience (0g0); stat is85 +#% to Experience Gained				1																																						ol339					ol338	ol340	is85												so2443	so2534							0
+st225	225	6	Elixir of Greed effect: effect of using Elixir of Greed (ey3), Elixir of Greater Greed (0g1); stat is80 #% Better Chance of Getting Magic Items				1																																						ol339					ol338	ol340	is80												so2443	so2534							0
+st226	226	6	Elixir of Wealth effect: effect of using Elixir of Wealth (ey4), Elixir of Greater Wealth (0g2); stat is79 #% Extra Gold from Monsters				1																																						ol339					ol338	ol340	is79												so2443	so2534							0
+st227	227		Shower of Rocks effect on target: applied to targets by Shower of Rocks (sk354), Shower of Rocks (sk595), Shower of Rocks (sk993); stat is119 #% Bonus to Attack Rating					1															1																						ol480					ol69		is119							120	1		255		so2456	so2534							0
+st228	228		Screaming Eagle effect on target: applied to targets by Screaming Eagle (sk374); applied by pr205 on 1 MonProp; stat is68 [attackrate]					1																1																					ol478	ol479				ol69		is68												so4766	so2534							0
+st229	229		Dragonheart buff: self state of Dragonheart (sk429), Dragonheart (sk981)														1																												ol101	ol102																		so0	so2534							0
+st230	230		Bend the Shadows buff: buff of Bend the Shadows (sk414); also set by Wychwind (sk343), sk655 (monster skill of Bartuc); applied by pr205 on 3 MonProp; stat is36 Damage Reduced by #%																						1																											is36							105	108	192	128	255	so0	so2534							0
+st231	231	3	Trap Rat Form (morph into Trap Rat): self state / aura of Trap Rat Form (sk376); required state for skills Quill Storm (sk377), Egg Trap (sk378), Thorn Wall (sk380); shapeshift: looks like monster Trap Rat (hcIdx 1686); applied by pr205 on 1 Runes (e.g. Cut); stat is25 Enhanced Weapon Damage +#%			1	1					1	1			1	1																									1								ol311	ol311	is25							50	1	255	255	192	so453	so2534	1	1686					0
+st232	232		Unshield Aura aura: aura of Unshield Aura (sk1196); stat is39 Fire Resist +#%				1				1						1																																			is39							50	73	255		255	so2445	so2534							0
+st233	233		Unreferenced state: stat is36 Damage Reduced by #%				1				1						1																																			is36												so2378	so2534							0
+st234	234		sk484 effect on target: applied to targets by sk484; stat is74 Replenish Life +#																																																	is74												so0	so0							0
+st235	235		Vindicate curse: curse from Vindicate (sk52), Vindicate (sk131); stat is415 Vindicate internal stat					1	1																																				ol347					ol373		is415							110	1	255	255		so2443	so2534							0
+st236	236	3	sk523 form (morph into Diablo): aura of sk523; also applied to targets by sk502; shapeshift: looks like monster Diablo (hcIdx 243); stat is76 Increase Maximum Life #%			1	1						1																																					ol69		is76												so2378	so2534	1	243					0
+st237	237	9	Thrill of the Hunt buff: buff of sk772, Thrill of the Hunt (sk1015); also set by sk1239 (monster skill of Uldyssian, Dark Edyrem King); applied by pr205 on 11 MonProp; stat is456 sk772 aura stat (state st237)								1																																		ol383					ol377		is456												so2300	so2534							0
+st238	238		Nightmare curse: curse from sk33 (monster skill of Feyr), Nightmare (sk697); stat is67 [velocitypercent]					1	1																																				ol348							is67							115	109	255	96	255	so2365	so2534							0
+st239	239		sk1212 effect on target: applied to targets by sk1212; required state for skills Mage Rage (sk1182)									1																																	ol539					ol444														so4927	so4926							0
+st240	240		Idol of Scosglen buff: self state of Idol of Scosglen (sk395); stat is67 [velocitypercent]														1																																			is67							110	74	255	144	144	so4822	so4829						146	0
+st241	241	7	Bloody Mary aura: aura of sk1204 (monster skill of Soul of Wrath); also set by Bloody Mary (sk672); stat is413 #% Bonus to Vitality when using an Apple				1																																						ol351					ol352		is413												so2486	so2534							0
+st242	242	7	Pagan Heart aura: self state / aura of Pagan Heart (sk673); stat is414 #% Bonus to Energy when using an Apple				1																																						ol353					ol354		is414							75	1	144	144	255	so2486	so2534							0
+st243	243		sk282 buff: buff of sk282, sk662 (monster skill of Duriel); stat is68 [attackrate]																				1																						ol434					ol69		is68							60	102	128			so0	so0							0
+st244	244	3	sk493 form (morph into Baal): applied to targets by sk493; shapeshift: looks like monster Baal (hcIdx 544); stat is76 Increase Maximum Life #%			1	1						1																																					ol69		is76												so2387	so2534	1	544				39791	0
+st245	245		sk493 aura: self state / aura of sk493, sk502, sk1150, sk1304				1																																						ol317					ol317														so2387	so2534							0
+st246	246		Balefire buff: buff of Balefire (sk312); also set by Balefire (sk117); stat is74 Replenish Life +#																																										ol505					ol505		is74												so0	so0							0
+st247	247		Self Weaken 2 aura: aura of Self Weaken 2 (sk546); also set by Self Weaken 1 (sk654); stat is39 Fire Resist +#%				1									1																													ol167					ol337		is39							50	1			255	so2443	so2534							0
+st248	248		Hamstring aura: self state / aura of Hamstring (sk689); stat is66 Stun Attack				1																																													is66							105	20	144	255	255	so2511	so2534							0
+st249	249		sk532 aura: aura of sk532, sk622; applied by pr205 on 3 MonProp; stat is36 Damage Reduced by #%				1				1						1																																			is36							33	102	255	255		so2378	so2534							0
+st250	250		Searing Glow buff: buff of Searing Glow (sk681); also applied to targets by sk72, Sunburn (sk830); stat is36 Damage Reduced by #%					1	1																																				ol444					ol69		is36							40	1	255	128		so2369	so2534							0
+st251	251		sk273 buff: buff of sk273; stat is329 +#% to Fire Spell Damage																																										ol465	ol466						is329												so0	so0							0
+st252	252		sk94 buff: buff of sk94; stat is250 Totembound Guardian flag																																															ol444		is250												so0	so0							0
+st253	253	3	Werewolf Form (morph into Wolf): self state / aura of Werewolf Form (sk1261), sk1283 (monster skill of Savage Wolf); required state for skills Mana Pulse (sk1262), Harbinger (sk1263), Twisted Claw (sk1264), Bladestorm (sk1284); shapeshift: looks like monster Wolf (hcIdx 430)			1	1					1	1			1	1				1																					1	1										14						255	73	255	255	192	so2346	so2346	1	430					0
+st254	254		Titan Strike aura: self state / aura of Titan Strike (sk8), Titan Strike (sk9); applied by pr205 on 1 UniqueItems, 1 MonProp (e.g. The Sentinel's Sorrow); stat is359 #% Bonus to Strength				1							1			1																																			is359							105	74	255	144	144	so453	so2534							0
